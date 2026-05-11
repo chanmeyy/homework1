@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feedback</title>
+</head>
+<body>
+    <fieldset>
+        <legend><h2>We appreciate your sharing!</h2></legend>
+        <form action="#">
+            <label for="full_name">Full Name:</label>                                                                                                                                                                                                                                                                                             
+            <input type="text" id="full_name" name="full_name" placeholder="Vutha Chanmey" required><br><br><label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male" >
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" checked>
+            <label for="female">Female</label>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="html1111@gmail.com" required>
+            <br><br>
+    
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="123abc;" required>
+            <br><br>
+    
+            <label for="birthday">Birthday:</label>
+            <input type="date" id="birthday" name="birthday">
+            <br><br>
+    
+            <label for="profile">Profile:</label>
+            <input type="file" id="profile" name="profile">
+            <br><br>
+    
+            <label for="contact">Local's Contact</label>
+            <input type="text" id="contact" name="contact" placeholder="012 345 678">
+            <br><br>
+    
+            <label>Among these places, how many have you visited?</label>
+            <div class="checkbox-group">
+                <input type="checkbox" id="kohtouch" name="places[]" value="Koh Touch" checked>
+                <label for="koh_touch">Koh Touch</label>
+    
+                <input type="checkbox" id="longset" name="places[]" value="Long Set Beach" checked>
+                <label for="long_set">Long Set Beach</label>
+    
+                <input type="checkbox" id="soksan" name="places[]" value="Sok San Beach" checked>
+                <label for="sok_san">Sok San Beach</label>
+    
+                <input type="checkbox" id="preksvay" name="places[]" value="Prek Svay" checked>
+                <label for="prek_svay">Prek Svay</label>
+            </div>
+            <dl>
+                <dt>How much do you satify <b>Koh Rong?</b></dt>
+                <dd>
+            <input type="radio" id="toobad" name="satisfaction"  value="Too Bad Experience">
+            <label for="rate1">Too Bad Experience</label>
+            <meter value="3" min="0" max="10" low="4" high="4"></meter>
+            <br>
+
+            <input type="radio" id="average" name="satisfaction"  value="Too Bad Experience">
+            <label for="avg">Average</label>
+            <meter id="avg" min="0" max="100" low="33" high="66" optimum="80" value="50">at 50/100</meter>
+            <br>
+
+            <input type="radio" id="satisfaction" name="satisfaction"  value="Too Bad Experience">
+            <label for="satify">Satify</label>
+            <meter id="satify" min="0" max="100" low="33" high="66" optimum="80" value="100">at 50/100</meter>
+                </dd>
+            </dl>
+            
+           <textarea rows="10" cols="50" placeholder="Please give us your overall feedback"></textarea>
+           <br><br>
+           <input type="submit" value="Submit">
+            <!-- <meter value="50"></meter> -->
+        </form>
+    
+    </fieldset>
+
+    <br>
+    <div class="email-link">
+        If you have any issues, please let us know. <a href="https://mail.google.com/mail/u/0/#inbox">info.chanmeow1027@gmail.com</a>
+    </div>
+    
+</body>
+</html>
